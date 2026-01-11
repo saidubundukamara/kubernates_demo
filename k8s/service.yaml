@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: devops-kubernates-demo-app-service
+  labels:
+    app: devops-kubernates-demo-app
+spec:
+  selector:
+    app: kubernates-demo-app
+  ports:
+    - protocol: TCP
+      port: 3000
+      targetPort: 3000
+  type: NodePort #change to LoadBalancer if running in cloud 
